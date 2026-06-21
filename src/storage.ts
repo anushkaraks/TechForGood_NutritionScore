@@ -1,0 +1,3 @@
+import type { MealPlan, NutritionResult } from './types';
+const PLAN='nutrition-score-plan-v1',RESULT='nutrition-score-result-v1';
+export const storage={loadPlan:():MealPlan|undefined=>{try{return JSON.parse(localStorage.getItem(PLAN)||'')||undefined}catch{return undefined}},savePlan:(p:MealPlan)=>localStorage.setItem(PLAN,JSON.stringify(p)),clearPlan:()=>localStorage.removeItem(PLAN),loadResult:():NutritionResult|undefined=>{try{return JSON.parse(localStorage.getItem(RESULT)||'')||undefined}catch{return undefined}},saveResult:(r:NutritionResult)=>localStorage.setItem(RESULT,JSON.stringify(r))};

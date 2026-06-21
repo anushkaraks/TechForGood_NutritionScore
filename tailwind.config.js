@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content: ['./index.html','./src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { primary:'#2563EB', navy:'#1E3A8A', canvas:'#F8FAFC' }, fontFamily:{sans:['Inter','ui-sans-serif','system-ui','sans-serif']}, boxShadow:{soft:'0 16px 40px -22px rgba(30,58,138,.28)'}, animation:{'fade-up':'fadeUp .45s ease-out both'}, keyframes:{fadeUp:{from:{opacity:'0',transform:'translateY(10px)'},to:{opacity:'1',transform:'translateY(0)'}}} } }, plugins: [] };
